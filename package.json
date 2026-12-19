@@ -1,0 +1,16 @@
+{
+  "name": "hw 23",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "dotenv": "^18.0.10",
+    "typescript": "^6.0.3"
+  },
+  "private": true
+}
